@@ -1,6 +1,10 @@
 Welcome to the Uber wiki!
-![Console](https://drive.google.com/open?id=1LTwiqVOmiOyZzUw2kUkz9FFrhcsv1MPu)
 
-![Driver table before ride](https://drive.google.com/open?id=1z0GoVxuQ8QdLE1jNNiVl0FbuzHzcNJoR)
+### Console
+![Console](https://github.com/sushil4u2/Uber/blob/master/resourses/images/console.png)
 
-![Driver table after ride](https://drive.google.com/open?id=1xqEXUMGX1NlU_f6-CJXkeUKnw1K8h3N_)
+### Driver table before ride
+![Driver table before ride](https://github.com/sushil4u2/Uber/blob/master/resourses/images/Driver_table_before_ride.png)
+
+### Driver table after ride
+![Driver table after ride](https://github.com/sushil4u2/Uber/blob/master/resourses/images/Driver_table_after_ride.png)
